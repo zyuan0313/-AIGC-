@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.runtime/
+backend/logs/
+backend/media/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+Thumbs.db
